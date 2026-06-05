@@ -1,0 +1,22 @@
+ Volume in drive C has no label.
+ Volume Serial Number is 7608-8B8D
+
+ Directory of C:\Users\ACER\Downloads\Mini linux Using Java\Mini Shell
+
+06-Jun-26  01:33 AM    <DIR>          .
+05-Jun-26  11:45 PM    <DIR>          ..
+06-Jun-26  12:07 AM                 0 .gitignore
+06-Jun-26  12:07 AM    <DIR>          docs
+06-Jun-26  12:05 AM    <DIR>          history
+06-Jun-26  12:05 AM    <DIR>          logs
+06-Jun-26  01:21 AM               770 network.txt
+06-Jun-26  01:33 AM                 0 out.txt
+06-Jun-26  12:39 AM             1,204 pom.xml
+06-Jun-26  12:07 AM                 0 README.md
+06-Jun-26  12:06 AM    <DIR>          scripts
+06-Jun-26  12:02 AM    <DIR>          src
+06-Jun-26  01:33 AM    <DIR>          target
+06-Jun-26  01:21 AM            21,062 tasks.txt
+06-Jun-26  12:44 AM    <DIR>          test
+               6 File(s)         23,036 bytes
+               9 Dir(s)  24,648,077,312 bytes free
